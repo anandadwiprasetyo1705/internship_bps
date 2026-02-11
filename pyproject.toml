@@ -1,0 +1,17 @@
+[project]
+name = "table_detection"
+version = "0.1.0"
+description = "FastAPI project for learning Poetry"
+authors = [
+    {name = "anandadwiprasetyo1705",email = "202310715065@mhs.ubharajaya.ac.id"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi (>=0.128.7,<0.129.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
